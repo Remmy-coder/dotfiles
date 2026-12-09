@@ -3,6 +3,8 @@ return {
 		"folke/snacks.nvim",
 		---@param _,
 		opts = function(_, opts)
+			opts.dashboard = { enabled = false }
+
 			for _, pos in ipairs({ "top", "bottom", "left", "right" }) do
 				opts[pos] = opts[pos] or {}
 				table.insert(opts[pos], {
